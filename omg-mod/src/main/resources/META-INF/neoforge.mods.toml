@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT License"
+
+[[mods]]
+modId="omg"
+version="0.1.0"
+displayName="Open Minecraft Git"
+authors="OMG"
+description='''
+In-game OMG for Minecraft 1.21.1. Reads Fixed Activity Logger logs, keeps the same world repository, and runs commit, branch, switch, merge, and rebase from /omg.
+'''
+
+[[dependencies.omg]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.221,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.omg]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.omg]]
+modId="activitylog"
+type="required"
+versionRange="[1.1.9,)"
+ordering="AFTER"
+side="BOTH"
