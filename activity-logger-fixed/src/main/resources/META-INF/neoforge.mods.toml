@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="MIT License"
+
+[[mods]]
+modId="activitylog"
+version="1.1.9"
+displayName="Activity Logger"
+authors="Wadrix"
+description='''
+A Server-Side mod that logs activity of players.
+This build fixes world switching, command logging, and block-change details.
+'''
+
+[[mixins]]
+config="activitylog.mixins.json"
+
+[[dependencies.activitylog]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.221,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.activitylog]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1]"
+ordering="NONE"
+side="BOTH"
