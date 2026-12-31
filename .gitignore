@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.omg/
+exports/
+.pytest_cache/
+_al_extract/
+_al_src/
+_tools/
+activity-logger-fixed/.gradle/
+activity-logger-fixed/build/
+activity-logger-fixed/run/
+omg-mod/.gradle/
+omg-mod/build/
+omg-mod/run/
